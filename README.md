@@ -39,7 +39,7 @@ Aplicação full stack com **Angular + TypeScript** no frontend e **Java 21 + Sp
 
 ### 🔹 Finance Dashboard
 Dashboard de análise financeira em **React + TypeScript + Vite**, com visualização de dados, importação CSV/JSON e testes automatizados.
-🔗 https://github.com/Karineprates/Finance-Dashboard-Dashboard
+🔗 https://github.com/Karineprates/Finance-Dashboard
 
 ### 🔹 Aplicativo Web de Notas
 Aplicativo full stack de notas com **React, Vite, Node.js e Express**, APIs REST e autenticação.
