@@ -37,9 +37,9 @@ Pipeline de dados meteorológicos com microsserviços: producer em **Python**, m
 Aplicação full stack com **Angular + TypeScript** no frontend e **Java 21 + Spring Boot** (Security, JPA, Swagger/OpenAPI) no backend.
 🔗 https://github.com/Karineprates/paises-frontend
 
-### 🔹 FinanceAI Dashboard
+### 🔹 Finance Dashboard
 Dashboard de análise financeira em **React + TypeScript + Vite**, com visualização de dados, importação CSV/JSON e testes automatizados.
-🔗 https://github.com/Karineprates/FinanceAI-Dashboard
+🔗 https://github.com/Karineprates/Finance-Dashboard-Dashboard
 
 ### 🔹 Aplicativo Web de Notas
 Aplicativo full stack de notas com **React, Vite, Node.js e Express**, APIs REST e autenticação.
